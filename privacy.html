@@ -18,7 +18,7 @@
 <main>
   <div class="card">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 24 August 2026</p>
+    <p class="updated">Last updated: 30 August 2026</p>
 
     <p>This policy explains what personal information the FastJob mobile app collects, why we
       collect it, who we share it with, and how you can control it.</p>
@@ -87,6 +87,20 @@
       <li>Notifications generated for you inside the app.</li>
     </ul>
 
+    <h3>Push notifications</h3>
+    <ul>
+      <li><strong>A notification token for your device.</strong> If you allow notifications, your
+        device is issued an identifier that lets us deliver an alert to it, and we store that
+        identifier against your account. It is not a name, an email or a phone number, and it
+        cannot be used to contact you outside the app.</li>
+      <li>You can refuse notifications and still use the app: everything appears in the
+        notifications list inside it either way. If you refuse, no token is collected at all.</li>
+      <li>The token is deleted when you sign out of the device and when you delete your
+        account. You can also switch notifications off at any time in your device settings.</li>
+      <li>The alert itself contains only what you would see in the app, such as who sent you a
+        message and the job it concerns. Message contents are shortened for display.</li>
+    </ul>
+
     <h3>Technical</h3>
     <ul>
       <li>Basic technical and error information needed to keep the service working and to
@@ -119,6 +133,7 @@
       <tr><td>Let both sides decide whether to work together</td><td>Profile, ratings, reviews, completion history</td></tr>
       <tr><td>Take and settle payments</td><td>Transaction records; identity and bank details held by Stripe</td></tr>
       <tr><td>Enable messaging and job questions</td><td>Messages, questions and answers</td></tr>
+      <tr><td>Alert you to messages, applications, assignments and payments</td><td>Your device's notification token</td></tr>
       <tr><td>Handle reports, blocks and disputes</td><td>Reports, messages and job records relevant to the case</td></tr>
       <tr><td>Meet legal, tax and accounting obligations</td><td>Transaction records</td></tr>
     </table>
@@ -140,8 +155,14 @@
       </tr>
       <tr>
         <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a></td>
-        <td>The address text you type into a search field</td>
-        <td>Returns address suggestions</td>
+        <td>The address text you type into a search field, and your device's notification token</td>
+        <td>Returns address suggestions, and delivers notifications to Android devices through
+          Firebase Cloud Messaging</td>
+      </tr>
+      <tr>
+        <td><a href="https://expo.dev/privacy" target="_blank" rel="noopener">Expo</a></td>
+        <td>Your device's notification token and the contents of the alert</td>
+        <td>Issues the token and passes each notification to Google for delivery</td>
       </tr>
     </table>
 
@@ -161,6 +182,8 @@
         leave, because they are part of that person's own history and we cannot rewrite it.</li>
       <li><strong>Reports</strong> are kept while they are being reviewed, and afterwards where
         needed to prevent repeat harm.</li>
+      <li><strong>Notification tokens</strong> are deleted as soon as you sign out of a device or
+        delete your account, and are replaced rather than accumulated when a device re-registers.</li>
     </ul>
 
     <h2>6. Deleting your account</h2>
@@ -173,7 +196,8 @@
       <li><strong>Access</strong> the personal information we hold about you.</li>
       <li><strong>Correct</strong> anything inaccurate — most of it you can edit in the app.</li>
       <li><strong>Delete</strong> your account, as described above.</li>
-      <li><strong>Withdraw</strong> location permission at any time in your device settings.</li>
+      <li><strong>Withdraw</strong> location or notification permission at any time in your
+        device settings.</li>
       <li><strong>Complain</strong> to us first, at the address below. If you are not satisfied,
         you can complain to the Office of the Australian Information Commissioner at
         <a href="https://www.oaic.gov.au" target="_blank" rel="noopener">oaic.gov.au</a>.</li>
